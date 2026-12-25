@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[      6507,        149]
-NotebookOptionsPosition[      5820,        130]
-NotebookOutlinePosition[      6239,        146]
-CellTagsIndexPosition[      6196,        143]
+NotebookDataLength[      6534,        150]
+NotebookOptionsPosition[      5847,        131]
+NotebookOutlinePosition[      6266,        147]
+CellTagsIndexPosition[      6223,        144]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -28,7 +28,7 @@ Cell[BoxData[{
     RowBox[{
      RowBox[{"3", " ", "+", " ", 
       RowBox[{"4", " ", "I"}]}], ",", " ", "z"}], "]"}]}], 
-  "\n"}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]"}], "\n", 
  RowBox[{
   RowBox[{"SetDirectory", "[", 
    RowBox[{"NotebookDirectory", "[", "]"}], "]"}], 
@@ -44,10 +44,10 @@ Cell[BoxData[{
          RowBox[{"I", " ", "y"}]}], "]"}], "]"}], ",", 
       RowBox[{"{", 
        RowBox[{"x", ",", 
-        RowBox[{"-", "9"}], ",", "9"}], "}"}], ",", 
+        RowBox[{"-", "5"}], ",", "5"}], "}"}], ",", 
       RowBox[{"{", 
        RowBox[{"y", ",", 
-        RowBox[{"-", "9"}], ",", "9"}], "}"}], ",", 
+        RowBox[{"-", "5"}], ",", "5"}], "}"}], ",", 
       RowBox[{"ColorFunction", "->", 
        RowBox[{"(", 
         RowBox[{
@@ -73,7 +73,7 @@ Cell[BoxData[{
       RowBox[{"PlotRangePadding", "->", "None"}]}], "]"}], ",", 
     RowBox[{"RasterSize", "->", "2048"}], ",", 
     RowBox[{"ImageSize", "->", "256"}]}], "]"}], 
-  "\n"}], "\[IndentingNewLine]", 
+  "\[IndentingNewLine]"}], "\n", 
  RowBox[{"SystemOpen", "[", 
   RowBox[{"Directory", "[", "]"}], "]"}], "\n"}], "Input",
  CellChangeTimes->{{3.976546238446148*^9, 3.976546238446148*^9}, {
@@ -90,10 +90,11 @@ Cell[BoxData[{
    3.976966992878401*^9, {3.97697447063282*^9, 3.976974471647981*^9}, {
    3.976975745995605*^9, 3.976975749650793*^9}, {3.9770601803390503`*^9, 
    3.977060188443413*^9}, 3.977060818590916*^9, {4.00718474764242*^9, 
-   4.0071848099232388`*^9}, {4.007184854440647*^9, 4.007184862575056*^9}, {
-   4.0071926262491436`*^9, 4.0071926577371273`*^9}, {4.007193226242195*^9, 
-   4.0071932335250473`*^9}},
- CellLabel->"In[9]:=",ExpressionUUID->"4b349670-afe1-fc45-9fe4-ca40c8a2dc22"],
+   4.0071848099232373`*^9}, {4.007184854440647*^9, 4.007184862575056*^9}, {
+   4.007192626249143*^9, 4.007192657737127*^9}, {4.007193226242195*^9, 
+   4.0071932335250463`*^9}, {4.007195600490898*^9, 
+   4.0071956068059998`*^9}},ExpressionUUID->"4b349670-afe1-fc45-9fe4-\
+ca40c8a2dc22"],
 
 Cell[BoxData["\<\"C:\\\\Users\\\\ckorm\\\\Documents\\\\Ks\\\\PC_Software\\\\\
 Mathematica\\\\PhasePortraits\"\>"], "Output",
@@ -146,11 +147,11 @@ CellTagsIndex->{}
 (*NotebookFileOutline
 Notebook[{
 Cell[CellGroupData[{
-Cell[580, 22, 3262, 73, 276, "Input",ExpressionUUID->"4b349670-afe1-fc45-9fe4-ca40c8a2dc22"],
-Cell[3845, 97, 905, 12, 52, "Output",ExpressionUUID->"c3f95b8a-c194-a240-bfd0-5961e3ea36b4"],
-Cell[4753, 111, 851, 11, 80, "Output",ExpressionUUID->"05fd3625-a4f3-8c43-9e9c-421abad0161c"]
+Cell[580, 22, 3289, 74, 276, "Input",ExpressionUUID->"4b349670-afe1-fc45-9fe4-ca40c8a2dc22"],
+Cell[3872, 98, 905, 12, 52, "Output",ExpressionUUID->"c3f95b8a-c194-a240-bfd0-5961e3ea36b4"],
+Cell[4780, 112, 851, 11, 32, "Output",ExpressionUUID->"05fd3625-a4f3-8c43-9e9c-421abad0161c"]
 }, Open  ]],
-Cell[5619, 125, 197, 3, 28, "Input",ExpressionUUID->"785ffa84-998d-9e4d-8d7a-8fd8b5360b56"]
+Cell[5646, 126, 197, 3, 28, "Input",ExpressionUUID->"785ffa84-998d-9e4d-8d7a-8fd8b5360b56"]
 }
 ]
 *)
